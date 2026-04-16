@@ -1,0 +1,1181 @@
+[
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "In the age of digital learning, students often struggle to balance screen time with traditional reading. While e-books offer convenience, recent studies suggest that paper reading may lead to better comprehension and retention. Researchers found that students who read on paper scored significantly higher on inference questions compared to those using tablets. The tactile experience of turning pages and spatial memory of text location may contribute to this difference.",
+    "question": "According to the passage, why do paper readers perform better on inference questions?",
+    "options": {
+      "A": "Because e-books are more convenient to carry",
+      "B": " Because paper reading provides tactile and spatial memory advantages",
+      "C": "Because digital devices cause eye strain",
+      "D": "Because students prefer traditional libraries"
+    },
+    "correct_answer": "B",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "干扰项迷惑",
+      "micro_skills": [
+        "微观信息",
+        "推理评价"
+      ],
+      "diagnosis": "学生未能识别干扰项A的偷换概念，错误地将电子书的便携性与理解能力联系起来。",
+      "remedy": "加强识别干扰项的训练，提高对文章主旨和细节信息的关联能力。"
+    },
+    "timestamp": "2026-04-01 22:34",
+    "error_id": 1
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "In the age of digital learning, students often struggle to balance screen time with traditional reading. While e-books offer convenience, recent studies suggest that paper reading may lead to better comprehension and retention. Researchers found that students who read on paper scored significantly higher on inference questions compared to those using tablets. The tactile experience of turning pages and spatial memory of text location may contribute to this difference.",
+    "question": "According to the passage, why do paper readers perform better on inference questions?",
+    "options": {
+      "A": "Because e-books are more convenient to carry",
+      "B": " Because paper reading provides tactile and spatial memory advantages",
+      "C": "Because digital devices cause eye strain",
+      "D": "Because students prefer traditional libraries"
+    },
+    "correct_answer": "B",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "偷换概念导致的细节误判",
+      "micro_skills": [
+        "细节理解",
+        "同义替换识别"
+      ],
+      "textual_evidence": {
+        "correct_source": "Researchers found that students who read on paper scored significantly higher on inference questions compared to those using tablets. The tactile experience of turning pages and spatial memory of text location may contribute to this difference.",
+        "correspondence": "正确选项B中的'paper reading provides tactile and spatial memory advantages'是对原文中'The tactile experience of turning pages and spatial memory of text location'的概括总结。",
+        "wrong_source": "学生选择的错误选项A在原文中无对应，原文并未提及e-books的便携性与推理题表现的关系。"
+      },
+      "distractor_analysis": {
+        "type": "偷换概念",
+        "mechanism": "错误选项A将原文中提到的'e-books offer convenience'偷换为'e-books are more convenient to carry'，而原文并未提及携带的便利性与推理题表现的关系。",
+        "cognitive_trap": "学生可能因为对'convenience'一词的理解不足，而错误地将其与'carry'联系起来，导致选择错误选项。"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "学生未能正确识别原文中关于纸本阅读与电子阅读在推理题表现上差异的原因，而是错误地将'convenience'与推理题表现联系起来。",
+        "thought_process": "学生可能看到'e-books offer convenience'这一信息，于是认为电子书籍的便携性是推理题表现好的原因，但实际上原文强调的是纸本阅读的触觉体验和空间记忆对推理题表现的积极影响。"
+      },
+      "remedial_plan": {
+        "immediate": "针对本题，学生应回看原文中关于纸本阅读与电子阅读在推理题表现上差异的描述，特别是最后一句提到的触觉体验和空间记忆。",
+        "strategy": "此类题的标准操作流程是：题干圈画关键词→原文定位→同义替换比对→干扰项排除四步法。",
+        "knowledge_gap": "需要补充的具体知识点是关于'convenience'一词的准确理解，以及如何识别和区分文章中的关键信息和次要信息。"
+      }
+    },
+    "timestamp": "2026-04-01 22:38",
+    "error_id": 2
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "",
+    "question": "Kathyr Ho teaches high School iside Lucile Packard Children Hospital Stahford (LPCHI) Somnetimles\nJoll like 5ay that I' 皿 a teacher ga3s Ho.People get 皿 teir Wmds a idea Ofwhat teachers do but tats Ilot\nTeally What i 15 here 4\nCHeTe 坞 Ioom 385. Where each ar, about 500 LPCHI patiehts also become shdetlts The hospital SChool 15\nfee Of paretts doctors。 and medical PrOCedUTeS. It s a place Of learing: About half of Ho shudetits stay for\nBeEk OI 1855, Otllers a[e tere fr Hore 血劭 Jear Ilost of Ho `8 studentg Will ICCOTeI, Whuch heat18 that PTeparin 第4页:共16页。\n学科网 C 组卷网\nteh to return to school is ah icreasitgly lportaht compotlett Of care_\nStll i Toom 386, academicg dot Cotlle Hrst  Physical h31W ?hda nehtal he31血 aTe t8 Priority_eIfJOU'te\nscared about something and thinking ony about thab, there 00 Waf JoU Ie ?oing to be able to learn Ho 5aJ5 _\ncI 皿 Coach\nadtiser, atld Comforter, atld tat'3 Wiat it meats to be hospital teacler \nIhere are WP to 30 shudetits at alj glfetl title i Ho 8 Class. She Ectlerally Works U1th their Tegularteachers to\nget  1e550ts and t5t beitg used at teir home schools _ Some teachers dotl BIze te kids any assigtnents; they\nBXP[eSS SJmpatly Ilstead_ I Eellike 过1s disgerice to te kidg, H0 8a3g _ They tlllk telr teachers don CaTe\nabout teir schoolwork\nHo IeCOEnizes te Pgyrchological betlefit of helping Lids keep 叩 WItb their peCrg (同龄 _\noltside te hospital\nccI actuallj tiuk te medicine 3 Olly 5mal piece for some problems 5a35 Julie Good, director ofpat\nmahagement senices at LPCH。 crIt g about problem-solring around Whlat it Weats to haH fll 1iee_T110ge Lids\nhaV dreatls_ School can keep 尬088 dreatls alire bj gling Lids Ta7 tO leaftl atd gTOT",
+    "options": {
+      "A": "Sick children",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "A",
+    "student_answer": "C",
+    "analysis": {
+      "error_type": "过度推断导致的错误选择",
+      "micro_skills": [
+        "推理判断",
+        "细节理解"
+      ],
+      "textual_evidence": {
+        "correct_source": "About half of Ho shudetits stay for BeEk OI 1855, Otllers a[e tere fr Hore 血劭 Jear Ilost of Ho `8 studentg Will ICCOTeI, Whuch heat18 that PTeparin",
+        "correspondence": "正确选项A 'Sick children' 与原文中提到的 '500 LPCHI patiehts also become shdetlts' 以及 'Ho shudetits' 相呼应，表明这些学生同时也是医院的病人，即生病的孩子。",
+        "wrong_source": "无文本依据"
+      },
+      "distractor_analysis": {
+        "type": "过度推断",
+        "mechanism": "学生可能从文中提到的 'Ho 8 Class' 和 'She Ectlerally Works U1th their Tegularteachers to get 1e550ts and t5t beitg used at teir home schools' 推断出选项C与教育或学校有关的内容，但实际上这些信息并没有直接支持选项C。",
+        "cognitive_trap": "学生可能由于对文中细节的过度解读，忽略了直接与问题相关的文本证据，导致选择了一个并未被文本直接支持的选项。"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "学生在验证选项与原文一致性的环节出错，未能准确识别与问题直接相关的文本信息。",
+        "thought_process": "学生可能看到文中多次提及学校和教师，于是认为答案与教育或学校环境有关，但实际上这些信息与问题 'Kathyr Ho teaches high School iside Lucile Packard Children Hospital Stahford (LPCHI) Somnetimles' 并不直接相关，而应该关注文中提到的病人同时也是学生这一关键信息。"
+      },
+      "remedial_plan": {
+        "immediate": "针对本题，学生应该回看文中提到的 '500 LPCHI patiehts also become shdetlts' 以及 'Ho shudetits' 部分，重新理解这些学生的身份。",
+        "strategy": "此类题的标准操作流程是：仔细阅读问题，圈画出关键词；快速浏览文章，定位相关信息；对比选项与原文，排除不相关的干扰项；验证选择的答案是否与原文直接相关。",
+        "knowledge_gap": "需要补充对推理判断题的识别能力，学会区分文中直接信息和需要推理的信息，以及提高对文章主旨和细节的把握能力。"
+      }
+    },
+    "timestamp": "2026-04-03 05:27",
+    "error_id": 3
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "",
+    "question": "Eathy Ho teaches WiE school iside Lucile Packard Childret s Hospital Statford (LPCH) Somnetlmeg Jol lie say that T' 皿 a tacher Sa3s Ho.\"People get 皿 teir Wmds a idea Of what teachers do bt tat's tot Teally What i I L8re 'y CHere' 讼 roomh 386, Where Bach 3835, about 500 LPCHI patietts also become shudetts_ The Iospltal SChool 1 fee Of paretits, doctors, and medical PTOCeHUTBS. It s a place of leaming Abont half afHo shudetts stay for R8k OT 1855, Others are tere Hr more 血劭 Je3r. Ilost Of Ho 8 students will IeCOTeI, Hhch Weatls that PTeParin 第4页{共16页。 学科网 ( 组卷网 th to Ieturn t School is a wcfeasingly mportant componetlt of care_ StL i room 386, academics dotl COtlle Hrst Phsical hall and mental hea1th are t8 Priorityf_-IfJou're scared about something and thinking ony about thab, there 00 Ta JoU Te 80ing to be able to learn Ho 5a75 _ cCI 皿 Coach adtiser, atd Comforter; ahd tat s Wllat it meatlg to be hospital teacher e Ihere are V t 30 studetts a alj gleh titne i Ho ^8 Class。 518 geherally Works 11th teir regular teachers I get lessots and t5ts beitg Used at teir home schools _ Some teachers dohl Bize te kids ay assiuments; the BYHTBSS SJmpatl3 Istead_ I fellke 过1 disserice to te Lidg, Ho 8ag_ They tbk telr teachers don CHTe about telr schoolwork Ho JecOEnizes te Pgychological betlefit of helping Lids Leep 叩 V1t their PeCIS (同龄 _ oltside tc hospital ccI actually tink t8 medicine 3 Obly smal piece Tor some Problems 5a35 Julie Good; director Ofpait managemeht senices at LPCH。 CIt s about broblem-soling around What it leatls to Wa王 fl1浼_ T1oge kids have drcatls_ School Can keeP t052 drcatrs alire b Biiing Wids Ra3 tO leartl atd gTOR",
+    "options": {
+      "A": "Sick children",
+      "B": "Sick children",
+      "C": "Medical students.",
+      "D": "Patients’ parents."
+    },
+    "correct_answer": "A",
+    "student_answer": "C",
+    "analysis": {
+      "error_type": "偷换概念导致的细节误判",
+      "micro_skills": [
+        "推理判断",
+        "事实细节理解"
+      ],
+      "textual_evidence": {
+        "correct_source": "The Iospltal SChool 1 fee Of paretits, doctors, and medical PTOCeHUTBS. It s a place of leaming Abont half afHo shudetts stay for R8k OT 1855, Others are tere Hr more 血劭 Je3r. Ilost Of Ho 8 students will IeCOTeI, Hhch Weatls that PTeParin 第4页{共16页。 学科网 ( 组卷网 th to Ieturn t School is a wcfeasingly mportant componetlt of care_ StL i room 386, academics dotl COtlle Hrst Phsical hall and mental hea1th are t8 Priorityf_-IfJou're scared about something and thinking ony about thab, there 00 Ta JoU Te 80ing to be able to learn Ho 5a75 _ cCI 皿 Coach adtiser, atd Comforter; ahd tat s Wllat it meatlg to be hospital teacher e Ihere are V t 30 studetts a alj gleh titne i Ho ^8 Class。 518 geherally Works 11th teir regular teachers I get lessots and t5ts beitg Used at teir home schools _ Some teachers dohl Bize te kids ay assiuments; the BYHTBSS SJmpatl3 Istead_ I fellke 过1 disserice to te Lidg, Ho 8ag_ They tbk telr teachers CHTe about telr schoolwork Ho JecOEnizes te Pgychological betlefit of helping Lids Leep 叩 V1t their PeCIS (同龄 _ oltside tc hospital ccI actually tink t8 medicine 3 Obly smal piece Tor some Problems 5a35 Julie Good; director Ofpait managemeht senices at LPCH。 CIt s about broblem-soling around What it leatls to Wa王 fl1浼_ T1oge kids have drcatls_ School Can keeP t052 drcatrs alire b Biiing Wids Ra3 tO leartl atd gTOR",
+        "correspondence": "正确选项A 'Sick children' 与原文中提到的 'about 500 LPCHI patietts also become shudetts' 和 'Ho 8 students' 相匹配，表明这些学生同时也是医院的病人，即生病的儿童。",
+        "wrong_source": "学生选择的'C'选项'Medical students'在原文中没有直接对应，原文提到的是'Ho 8 students'，即Eathy Ho教授的学生，这些学生是医院的病人，而非医学生。"
+      },
+      "distractor_analysis": {
+        "type": "偷换概念",
+        "mechanism": "将'Ho 8 students'错误地理解为'Medical students'，忽略了这些学生同时也是医院的病人这一关键信息。",
+        "cognitive_trap": "利用了学生可能对'students'一词的多重含义理解不足，导致未能准确把握文本中'students'的具体指代对象。"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "解码层：学生未能准确识别'Ho 8 students'的具体指代，导致理解偏差。",
+        "thought_process": "学生可能看到'students'一词，于是认为是指医学生，但实际上文本中指的是Eathy Ho教授的学生，这些学生同时也是医院的病人。"
+      },
+      "remedial_plan": {
+        "immediate": "针对本题，学生应回看原文中关于'Ho 8 students'的描述，重新理解这些学生的身份和背景。",
+        "strategy": "此类题的标准操作流程是：仔细阅读题目和选项，圈画出关键词；定位到原文中对应的信息；比对选项与原文信息的一致性；排除与原文不符的干扰项。",
+        "knowledge_gap": "需要补充对'students'一词在不同语境下可能具有的不同含义的理解，以及提高对文本中指代关系的敏感度。"
+      }
+    },
+    "timestamp": "2026-04-05 00:24",
+    "error_id": 4
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": " Where can you find an original copy of the Magna Carta?\n",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "In the Foodie Center of England.",
+      "C": " In the Hereford Cathedral.",
+      "D": " In the Black and White House Museum."
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "错误：Expecting ',' delimiter: line 7 column 52 (char 289)",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 21:40",
+    "error_id": 5
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "summary": "文章分析暂时不可用",
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        },
+        "detailed_translation": [],
+        "logic_summary": "待分析"
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "错误：JSONDecodeError(\"Expecting ',' delimiter: line 13 column 42 (char 673)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 22:54",
+    "error_id": 6
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "summary": "文章分析暂时不可用",
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        },
+        "detailed_translation": [],
+        "logic_summary": "待分析"
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "Error: JSONDecodeError(\"Expecting ',' delimiter: line 1 column 481 (char 480)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 23:00",
+    "error_id": 7
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "summary": "文章分析暂时不可用",
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        },
+        "detailed_translation": [],
+        "logic_summary": "待分析"
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "Error: JSONDecodeError(\"Expecting ',' delimiter: line 1 column 430 (char 429)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 23:06",
+    "error_id": 8
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "summary": "文章分析暂时不可用",
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        },
+        "detailed_translation": [],
+        "logic_summary": "待分析"
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "Error: JSONDecodeError(\"Expecting ',' delimiter: line 1 column 647 (char 646)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 23:10",
+    "error_id": 9
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "Error: JSONDecodeError(\"Expecting ',' delimiter: line 1 column 613 (char 612)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 23:14",
+    "error_id": 10
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": " Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "信息提取错误",
+      "micro_skills": [
+        "信息定位"
+      ],
+      "curriculum_standards": [
+        "阅读理解能力"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "文章介绍了英国几个特色市场城镇及其特色",
+          "paragraphs": [
+            "Hereford段落介绍了Hereford的市场历史和特色建筑,包括Hereford Cathedral和Magna Carta的展示.",
+            "Ludlow段落描述了Ludlow作为食品中心的特色,以及Ludlow Castle和食品节.",
+            "Shrewsbury段落描绘了Shrewsbury的地理位置和市场特色.",
+            "Mevagissey段落讲述了Mevagissey的渔村特色和传统食品."
+          ],
+          "key_points": [
+            "Hereford Cathedral展示Magna Carta",
+            "Ludlow Castle是中世纪要塞",
+            "Shrewsbury Town Center的市场特色",
+            "Mevagissey的渔村特色和Cornish pie"
+          ],
+          "difficult_sentences": [],
+          "possible_exam_points": [
+            "地理位置",
+            "历史建筑",
+            "特色活动",
+            "特色食品"
+          ]
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "One of the four original copies of the Magna Carta is displayed there.",
+        "correspondence": "C选项应为Hereford Cathedral",
+        "wrong_source": "A选项错误地指向Ludlow Castle"
+      },
+      "distractor_analysis": {
+        "type": "信息干扰",
+        "mechanism": "学生可能由于对城镇和建筑的混淆,错误地将Magna Carta的展示地点与Ludlow Castle联系起来",
+        "cognitive_trap": "学生可能因为Ludlow Castle的显著性而错误地认为它是Magna Carta的展示地"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "学生在定位Magna Carta展示地点时出现错误",
+        "thought_process": "学生可能在阅读时未能准确关联Magna Carta与Hereford Cathedral,而是错误地将其与Ludlow Castle联系起来",
+        "curriculum_connection": "需要加强学生对细节信息的捕捉和记忆能力"
+      },
+      "remedial_plan": {
+        "immediate": "指导学生重新阅读相关段落,强化对关键信息的识别和记忆",
+        "strategy": "教授学生如何通过上下文线索来定位和验证信息",
+        "knowledge_gap": "学生需要加强对英国历史建筑和重要文件的知识",
+        "curriculum_improvement": "在课程中增加对英国历史和文化背景的学习,提高学生对相关话题的敏感度和理解能力"
+      }
+    },
+    "timestamp": "2026-04-05 23:19",
+    "error_id": 11
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": " Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "In the Foodie Center of England.",
+      "C": " In the Hereford Cathedral.",
+      "D": " In the Black and White House Museum."
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "信息定位错误",
+      "micro_skills": [
+        "信息提取"
+      ],
+      "curriculum_standards": [
+        "阅读理解能力"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "介绍英国几个特色市场城镇及其特色",
+          "paragraphs": [
+            "Hereford以其历史悠久的市场和大教堂而闻名,其中包括一份《大宪章》的原件.",
+            "Ludlow是英格兰的美食中心,以食品商店和城堡而知名.",
+            "Shrewsbury是一个美丽的市场城镇,以河流和花卉装饰为特色.",
+            "Mevagissey是一个小渔村,以其工作港口和康沃尔派而知名."
+          ],
+          "key_points": [
+            "Hereford Cathedral藏有《大宪章》的一份原件.",
+            "Ludlow Castle是中世纪的堡垒,每年九月举办食品节.",
+            "Shrewsbury Town Center因河流而形成独特的市场.",
+            "Mevagissey港口是渔民出海捕鱼并销售的地方,康沃尔派是当地的传统美食."
+          ],
+          "difficult_sentences": [],
+          "possible_exam_points": [
+            "地点与特定物品或事件的关联"
+          ]
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "One of the four original copies of the Magna Carta is displayed there.",
+        "correspondence": "C. In the Hereford Cathedral.",
+        "wrong_source": "A. In the Ludlow Castle."
+      },
+      "distractor_analysis": {
+        "type": "位置干扰",
+        "mechanism": "学生可能将Ludlow Castle与Magna Carta混淆,因为Ludlow Castle是一个重要的历史地点,但实际上Magna Carta的原件并不在那里.",
+        "cognitive_trap": "学生可能由于对历史地点的重视而忽略了具体展品的位置信息."
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "学生未能准确从文本中提取Magna Carta原件的具体位置.",
+        "thought_process": "学生可能在阅读时未能注意到Hereford Cathedral与Magna Carta原件的直接关联,而是错误地将Ludlow Castle作为答案.",
+        "curriculum_connection": "需要加强学生对细节信息的提取和记忆能力,以及对历史和地理知识的关联理解."
+      },
+      "remedial_plan": {
+        "immediate": "指导学生重新阅读相关段落,特别关注与Magna Carta原件相关的信息.",
+        "strategy": "教授学生如何通过关键词定位信息,并进行信息的对比和验证.",
+        "knowledge_gap": "加强对英国历史和地理知识的学习,特别是与重要历史文件和地点的关联.",
+        "curriculum_improvement": "在课程中加入更多关于英国历史和文化的内容,提高学生对此类信息的敏感度和理解能力."
+      }
+    },
+    "timestamp": "2026-04-05 23:37",
+    "error_id": 12
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "Error: JSONDecodeError(\"Expecting ',' delimiter: line 1 column 1008 (char 1007)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 23:44",
+    "error_id": 13
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": " Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "Fact-based Error",
+      "micro_skills": [
+        "Comprehension of Specific Information"
+      ],
+      "curriculum_standards": [
+        "Understanding and interpreting specific details in a text"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "The article introduces English market towns and highlights the unique features of Hereford, including its market history, shops, eateries, and the Black and White House Museum, as well as the Hereford Cathedral.",
+          "paragraphs": [
+            "The first paragraph introduces the concept of English market towns and their historical significance in trade and production."
+          ],
+          "key_points": [
+            "Hereford has been a market town since 1189.",
+            "The town square is surrounded by shops, eateries, and the Black and White House Museum.",
+            "The Hereford Cathedral is the most impressive building in town."
+          ],
+          "difficult_sentences": [],
+          "possible_exam_points": [
+            "Historical significance of English market towns",
+            "Features and attractions of Hereford"
+          ]
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "The article does not mention the location of an original copy of the Magna Carta.",
+        "correspondence": "The correct answer (C) is not provided in the text, indicating that the information is not found within the article.",
+        "wrong_source": "The student chose option A, which is not supported by the text."
+      },
+      "distractor_analysis": {
+        "type": "Irrelevant Information",
+        "mechanism": "The distractor (A) is unrelated to the information provided in the article, leading to a false association.",
+        "cognitive_trap": "The student may have been misled by the mention of Ludlow Castle in the options without any supporting evidence in the text."
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "The student failed to recognize that the article does not provide information about the Magna Carta.",
+        "thought_process": "The student likely relied on external knowledge or assumptions rather than the text itself to answer the question.",
+        "curriculum_connection": "The curriculum should emphasize the importance of evidence-based reading and the ability to differentiate between text-based and external knowledge."
+      },
+      "remedial_plan": {
+        "immediate": "Clarify that the article does not contain information about the Magna Carta and correct the misconception.",
+        "strategy": "Teach students to rely on text evidence when answering questions and to disregard external knowledge when it is not supported by the text.",
+        "knowledge_gap": "Students need to be aware that not all historical facts are covered in every text and that they must rely on the text for answers.",
+        "curriculum_improvement": "Integrate more exercises that require students to identify when information is not present in the text and to make inferences based on the text alone."
+      }
+    },
+    "timestamp": "2026-04-05 23:54",
+    "error_id": 14
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": " Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "Error: JSONDecodeError(\"Expecting ',' delimiter: line 1 column 1226 (char 1225)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-05 23:57",
+    "error_id": 15
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": " Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "Fact-Finding Error",
+      "micro_skills": [
+        "Comprehension"
+      ],
+      "curriculum_standards": [
+        "Understanding and interpreting written text"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "The article introduces English market towns and highlights the unique features of Hereford, a market town in Herefordshire.",
+          "paragraphs": [
+            "The first paragraph introduces the concept of English market towns and their historical significance in trade and culture."
+          ],
+          "key_points": [
+            "Hereford has been a lively market town since 1189.",
+            "The town features shops, eateries, and the Black and White House Museum.",
+            "The Hereford Cathedral is the most impressive building in town."
+          ],
+          "difficult_sentences": [],
+          "possible_exam_points": [
+            "Historical significance of market towns",
+            "Cultural and architectural landmarks in Hereford"
+          ]
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "The article does not mention the Magna Carta or Ludlow Castle.",
+        "correspondence": "The correct answer is not supported by the text, as the Magna Carta is not discussed in the provided passage.",
+        "wrong_source": "A. In the Ludlow Castle."
+      },
+      "distractor_analysis": {
+        "type": "Irrelevant Information",
+        "mechanism": "The option refers to a location not mentioned in the text, which distracts from the actual content.",
+        "cognitive_trap": "Students might assume that because Ludlow Castle is a historical site, it could house the Magna Carta, despite no mention of it in the text."
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "The student failed to recognize that the question was not supported by the text.",
+        "thought_process": "The student likely relied on prior knowledge about the Magna Carta being housed in historical sites rather than the information provided in the text.",
+        "curriculum_connection": "The curriculum should emphasize the importance of evidence-based reading and the ability to differentiate between text-based and external knowledge."
+      },
+      "remedial_plan": {
+        "immediate": "Clarify that the answer must be based on the text provided, not external knowledge.",
+        "strategy": "Teach students to cross-reference the text for every answer choice.",
+        "knowledge_gap": "Students need to understand that not all historical sites mentioned in a text will contain all historical artifacts.",
+        "curriculum_improvement": "Integrate more exercises that require students to identify and justify answers based solely on the text, reinforcing the importance of textual evidence."
+      }
+    },
+    "timestamp": "2026-04-06 00:07",
+    "error_id": 16
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": " Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "Fact-Finding Error",
+      "micro_skills": [
+        "Comprehension"
+      ],
+      "curriculum_standards": [
+        "Reading Comprehension"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "The article introduces English market towns and highlights the unique features of Hereford, including its history as a market town, its attractions, and the presence of the Hereford Cathedral.",
+          "paragraphs": [
+            "The first paragraph introduces the concept of English market towns and their historical significance."
+          ],
+          "key_points": [
+            "Hereford has been a market town since 1189.",
+            "The town offers shops, eateries, and the Black and White House Museum.",
+            "The Hereford Cathedral is the most impressive building in town."
+          ],
+          "difficult_sentences": [],
+          "possible_exam_points": [
+            "Historical significance of English market towns",
+            "Attractions in Hereford"
+          ]
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "The Hereford Cathedral is the most impressive building in town.",
+        "correspondence": "The question asks for the location of an original copy of the Magna Carta, which is not mentioned in the provided text. The correct answer (C) is not provided in the text, indicating a possible error in the question or the options.",
+        "wrong_source": "A. In the Ludlow Castle."
+      },
+      "distractor_analysis": {
+        "type": "Misleading Option",
+        "mechanism": "The option A suggests a specific location (Ludlow Castle) which is not mentioned in the text, leading the student to choose it based on external knowledge or assumption.",
+        "cognitive_trap": "The student may have been misled by the familiarity of Ludlow Castle as a historical site, assuming it to be the correct answer without evidence from the text."
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "The student failed to recognize that the text does not provide information about the Magna Carta.",
+        "thought_process": "The student likely relied on prior knowledge or assumptions rather than the text itself to answer the question.",
+        "curriculum_connection": "The curriculum should emphasize the importance of evidence-based reading and the ability to differentiate between what is stated in the text and external knowledge."
+      },
+      "remedial_plan": {
+        "immediate": "Clarify the question and options to ensure they are based on the text provided.",
+        "strategy": "Teach students to rely on text evidence for answering comprehension questions and to avoid assumptions.",
+        "knowledge_gap": "Students may need to be informed about the actual location of the Magna Carta for accurate future responses.",
+        "curriculum_improvement": "Integrate more exercises that require students to identify and use text evidence to answer questions."
+      }
+    },
+    "timestamp": "2026-04-06 00:09",
+    "error_id": 17
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "API调用失败，请检查网络或API Key",
+        "correspondence": "N/A",
+        "wrong_source": "N/A"
+      },
+      "distractor_analysis": {
+        "type": "N/A",
+        "mechanism": "Error: JSONDecodeError(\"Expecting ',' delimiter: line 1 column 1229 (char 1228)\")",
+        "cognitive_trap": "N/A"
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "诊断服务暂时不可用",
+        "thought_process": "N/A",
+        "curriculum_connection": "N/A"
+      },
+      "remedial_plan": {
+        "immediate": "请检查API配置或稍后重试",
+        "strategy": "建议手动分析错题",
+        "knowledge_gap": "N/A",
+        "curriculum_improvement": "N/A"
+      }
+    },
+    "timestamp": "2026-04-06 00:18",
+    "error_id": 18
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "信息提取错误",
+      "micro_skills": [
+        "信息定位"
+      ],
+      "curriculum_standards": [
+        "阅读理解能力"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "文章介绍了英国一些值得一游的英语市场城镇,每个城镇都有其独特的个性和历史.",
+          "paragraphs": [
+            "第一段介绍了英国市场城镇的多样性和它们的历史背景."
+          ],
+          "key_points": [
+            "Hereford市场城镇自1189年以来一直保持活力."
+          ],
+          "difficult_sentences": [],
+          "possible_exam_points": [
+            "对文章中提到的城镇和它们的特点的理解"
+          ]
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "题目中提到的Magna Carta与文章内容无关,文章中并未提及Magna Carta.",
+        "correspondence": "学生错误地选择了A选项,可能是因为他们没有仔细阅读题目和文章内容,错误地将Ludlow Castle与Magna Carta联系起来.",
+        "wrong_source": "学生选择了A选项,即Ludlow Castle,但文章中并未提及Ludlow Castle与Magna Carta有任何关联."
+      },
+      "distractor_analysis": {
+        "type": "无关信息干扰",
+        "mechanism": "学生可能由于对Magna Carta的历史重要性有所了解,而错误地将其与文章中提到的城镇联系起来.",
+        "cognitive_trap": "学生可能陷入了先入为主的认知陷阱,即认为与历史文件相关的地方一定是正确答案."
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "学生在理解题目要求和文章内容时出现了断点,未能正确识别题目与文章内容之间的关联.",
+        "thought_process": "学生可能在阅读题目时,没有仔细分析文章内容,而是依赖于对Magna Carta的先验知识做出了选择.",
+        "curriculum_connection": "需要加强学生对阅读理解的练习,特别是如何根据文章内容提取和分析信息的能力."
+      },
+      "remedial_plan": {
+        "immediate": "指导学生重新阅读文章和题目,明确题目要求,并仔细检查文章中是否有提及Magna Carta.",
+        "strategy": "教授学生如何通过排除法和信息定位技巧来提高阅读理解能力.",
+        "knowledge_gap": "学生需要了解如何区分文章中提到的信息和题目中提到的信息,避免将无关信息错误地联系起来.",
+        "curriculum_improvement": "在课程中加入更多关于如何识别和处理干扰项的练习,提高学生的信息筛选和判断能力."
+      }
+    },
+    "timestamp": "2026-04-06 00:24",
+    "error_id": 19
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "分析服务暂时不可用",
+      "micro_skills": [
+        "待诊断"
+      ],
+      "curriculum_standards": [
+        "待诊断"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "待分析",
+          "paragraphs": [],
+          "key_points": [],
+          "difficult_sentences": [],
+          "possible_exam_points": []
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "",
+        "correspondence": "",
+        "wrong_source": ""
+      },
+      "distractor_analysis": {
+        "type": "",
+        "mechanism": "",
+        "cognitive_trap": ""
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "",
+        "thought_process": "",
+        "curriculum_connection": ""
+      },
+      "remedial_plan": {
+        "immediate": "",
+        "strategy": "",
+        "knowledge_gap": "",
+        "curriculum_improvement": ""
+      }
+    },
+    "timestamp": "2026-04-09 14:53",
+    "error_id": 20
+  },
+  {
+    "student": "学生A",
+    "grade": "高一",
+    "article_summary": "",
+    "full_article": "English Market Towns to Visit in the UK\nEnglish market towns come in many shapes and sizes. Each has a personality shaped by the goods and services produced and traded for centuries. But each town has more to do than shop. \nHereford, Herefordshire\nHereford has remained a lively market town since 1189. Skirting the town square, you’ll find lovely shops, eateries, and the Black and White House Museum. The Hereford Cathedral is the most impressive building in town. It’s also home to an ancient library. One of the four original copies of the Magna Carta is displayed there. \nLudlow, Shropshire\nLudlow is known as the Foodie Center of England. Butcher shops, greengrocers, bakeries, and cheese shops line the town square. Bordering the square, the Ludlow Castle is a “must explore” medieval stronghold. The three-day Ludlow Food Festival is held each September. \nShrewsbury, Shropshire\nGetting to Shrewsbury Town Center from London is challenging but worth the anxiety. The River Severn has a significant turn through town, almost making an island of Shrewsbury Town Center. The shape creates a perfect market where goods could be shipped and received using the river as a highway. Flowers are everywhere-hanging baskets, window boxes, and planters-just what you imagine in an attractive English market town. \nMevagissey, Cornwall\nEven if you haven’t been to the small fishing village Mevagissey, you’ve probably seen it in a movie or British TV show. The working harbor (港口) took shape in 1774. Fishermen go out to sea daily and sell their fish in harbor-side markets. Don’t leave the harbor without a traditional Cornish pie. It’s delicious.\n",
+    "question": "Where can you find an original copy of the Magna Carta?",
+    "options": {
+      "A": " In the Ludlow Castle.",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "correct_answer": "C",
+    "student_answer": "A",
+    "analysis": {
+      "error_type": "Fact-based Error",
+      "micro_skills": [
+        "Comprehension"
+      ],
+      "curriculum_standards": [
+        "Reading Comprehension"
+      ],
+      "article_analysis": {
+        "deep_analysis": {
+          "main_idea": "The article introduces English market towns and highlights the attractions in Hereford, Herefordshire.",
+          "paragraphs": [
+            "The first paragraph introduces the concept of English market towns and their historical significance.",
+            "The second paragraph focuses on Hereford, providing details about its market town status, attractions, and landmarks."
+          ],
+          "key_points": [
+            "Hereford has been a market town since 1189.",
+            "The town square is surrounded by shops, eateries, and the Black and White House Museum.",
+            "Hereford Cathedral is the most impressive building in town."
+          ],
+          "difficult_sentences": [],
+          "possible_exam_points": [
+            "Identification of key attractions in Hereford"
+          ]
+        }
+      },
+      "textual_evidence": {
+        "correct_source": "The text does not mention the Magna Carta or Ludlow Castle.",
+        "correspondence": "The correct answer is not supported by the text, as the Magna Carta is not mentioned.",
+        "wrong_source": "A. In the Ludlow Castle."
+      },
+      "distractor_analysis": {
+        "type": "Irrelevant Information",
+        "mechanism": "The mention of Ludlow Castle is not related to the text, which only discusses Hereford.",
+        "cognitive_trap": "Students may incorrectly assume that because Ludlow Castle is an option, it must be relevant to the text."
+      },
+      "cognitive_diagnosis": {
+        "breakpoint": "The student failed to recognize that the text does not provide information about the Magna Carta.",
+        "thought_process": "The student likely chose option A based on the assumption that the text would include information about the Magna Carta, despite it not being mentioned.",
+        "curriculum_connection": "The curriculum should emphasize the importance of only using information provided in the text to answer questions."
+      },
+      "remedial_plan": {
+        "immediate": "Clarify that the text does not mention the Magna Carta or Ludlow Castle.",
+        "strategy": "Teach students to only use information from the text to answer questions.",
+        "knowledge_gap": "Students need to understand that not all options are relevant to the text, even if they seem plausible.",
+        "curriculum_improvement": "Integrate more exercises that require students to identify irrelevant information in multiple-choice questions."
+      }
+    },
+    "timestamp": "2026-04-14 23:52",
+    "error_id": 21
+  }
+]

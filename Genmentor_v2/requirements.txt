@@ -1,0 +1,17 @@
+# 核心依赖
+streamlit>=1.30.0
+pandas>=2.1.0
+plotly>=5.18.0
+python-docx>=0.8.11
+Pillow>=10.1.0
+numpy>=1.26.0
+
+# OCR依赖（拍照识别功能）
+paddleocr>=2.7.0
+
+# AI分析依赖
+openai>=1.10.0
+
+# 其他依赖
+requests>=2.31.0
+python-dotenv>=1.0.0
